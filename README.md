@@ -188,7 +188,7 @@ Configure the production database, authentication, storage, payment, AI, and all
 - Enforce authorization and ownership checks on the server for every protected operation.
 - Validate incoming request data before processing it.
 - Verify payment notifications and gateway responses before changing an order's paid or fulfilled state.
-- Grant digital download access only after the backend confirms eligibility.
+- Grant digital download access only after the backend confirms the eligibility.
 - Keep audit records for sensitive administrative and payment-review actions.
 
 ## Developer
