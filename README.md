@@ -9,8 +9,8 @@
 <p align="center">
   <a href="https://pixelmart-server-mnyp.onrender.com">Live API</a> ·
   <a href="https://pixelmart-client-coral.vercel.app/">Live Client</a> ·
-  <a href="https://github.com/shourovkumar/pixelmart-server">Server Repository</a> ·
-  <a href="https://github.com/shourovkumar/pixelmart-client">Client Repository</a>
+  <a href="https://github.com/pushpitadeveloper/pixelmart-server">Server Repository</a> ·
+  <a href="https://github.com/pushpitadeveloper/pixelmart-client">Client Repository</a>
 </p>
 
 ---
@@ -121,7 +121,7 @@ The server is responsible for enforcing authorization and validating critical bu
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/shourovkumar/pixelmart-server.git
+git clone https://github.com/pushpitadeveloper/pixelmart-server.git
 cd pixelmart-server
 ```
 
@@ -172,7 +172,7 @@ Production health endpoint: https://pixelmart-server-mnyp.onrender.com/api/healt
 
 The frontend client is maintained separately:
 
-- **Client:** https://github.com/shourovkumar/pixelmart-client
+- **Client:** https://github.com/pushpitadeveloper/pixelmart-client
 
 ## Deployment
 
@@ -193,11 +193,11 @@ Configure the production database, authentication, storage, payment, AI, and all
 
 ## Developer
 
-**Shourov Kumar**
+**Pushpita Das Proma**
 
-GitHub: https://github.com/shourovkumar
+GitHub: https://github.com/pushpitadeveloper
 
-Portfolio: https://shourovkumar.com
+Portfolio: https://pushpitadasproma.com
 
 ---
 
