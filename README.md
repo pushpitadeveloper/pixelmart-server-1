@@ -197,8 +197,5 @@ Configure the production database, authentication, storage, payment, AI, and all
 
 GitHub: https://github.com/pushpitadeveloper
 
-Portfolio: https://pushpitadasproma.com
-
----
-
+Portfolio: https://pushpita-professional-portfolio.netlify.app/
 <p align="center">Built as the backend of the PixelMart digital marketplace.</p>
